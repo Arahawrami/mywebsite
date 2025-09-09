@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ku">
+<head>
+  <meta charset="UTF-8">
+  <title>Register</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <button onclick="goTo('index.html')">Home</button>
+      <button onclick="goTo('register.html')">ناو تۆمارکردن</button>
+      <button onclick="goTo('info.html')">زانیاری</button>
+    </nav>
+    <button id="signBtn"></button>
+  </header>
+  <div class="container">
+    <h2>فۆڕمی ناو تۆمارکردن</h2>
+    <form id="regForm" onsubmit="addPerson(event)">
+      <input type="text" id="name" placeholder="ناو">
+      <input type="number" id="age" placeholder="تەمەن">
+      <input type="text" id="phone" placeholder="ژمارەی تەلەفۆن">
+      <button type="submit" class="action">تۆمارکردن</button>
+    </form>
+    <div id="nameList" class="name-list"></div>
+  </div>
+</body>
+</html>

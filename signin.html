@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ku">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign In</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <button onclick="goTo('index.html')">Home</button>
+      <button onclick="goTo('register.html')">ناو تۆمارکردن</button>
+      <button onclick="goTo('info.html')">زانیاری</button>
+    </nav>
+    <button id="signBtn"></button>
+  </header>
+  <div class="container">
+    <h2>Sign In</h2>
+    <form onsubmit="signIn(event)">
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit" class="action">تۆمارکردن</button>
+    </form>
+  </div>
+</body>
+</html>
